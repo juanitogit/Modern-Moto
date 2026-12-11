@@ -1,7 +1,7 @@
 ![Modern Moto para Vector. Centro de control y editor en un Motorola Edge 60 Fusion](docs/img/portada.jpg)
 
 <p align="center">
-  <strong><a href="https://github.com/juanitogit/Modern-Moto/releases/download/v0.9.2/Modern-Moto-0.9.2.apk">Descargar APK · v0.9.2</a></strong>
+  <strong><a href="https://github.com/juanitogit/Modern-Moto/releases/download/v0.9.3/Modern-Moto-0.9.3.apk">Descargar APK · v0.9.3</a></strong>
   &nbsp; · &nbsp; <a href="README.en.md">English</a>
   &nbsp; · &nbsp; <a href="#instalación">Instalación</a>
   &nbsp; · &nbsp; <a href="#compatibilidad">Compatibilidad</a>

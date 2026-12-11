@@ -1,7 +1,7 @@
 ![Modern Moto for Vector. The control center and tile editor on a Motorola Edge 60 Fusion](docs/img/portada-en.jpg)
 
 <p align="center">
-  <strong><a href="https://github.com/juanitogit/Modern-Moto/releases/download/v0.9.2/Modern-Moto-0.9.2.apk">Download APK · v0.9.2</a></strong>
+  <strong><a href="https://github.com/juanitogit/Modern-Moto/releases/download/v0.9.3/Modern-Moto-0.9.3.apk">Download APK · v0.9.3</a></strong>
   &nbsp; · &nbsp; <a href="README.md">Español</a>
   &nbsp; · &nbsp; <a href="#installation">Installation</a>
   &nbsp; · &nbsp; <a href="#compatibility">Compatibility</a>
