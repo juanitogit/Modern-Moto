@@ -1,7 +1,7 @@
 ![Modern Moto para Vector. Centro de control y editor en un Motorola Edge 60 Fusion](docs/img/portada.jpg)
 
 <p align="center">
-  <strong><a href="https://github.com/juanitogit/Modern-Moto/releases/download/v0.9.0/Modern-Moto-0.9.0.apk">Descargar APK · v0.9.0</a></strong>
+  <strong><a href="https://github.com/juanitogit/Modern-Moto/releases/download/v0.9.1/Modern-Moto-0.9.1.apk">Descargar APK · v0.9.1</a></strong>
   &nbsp; · &nbsp; <a href="#instalación">Instalación</a>
   &nbsp; · &nbsp; <a href="#compatibilidad">Compatibilidad</a>
   &nbsp; · &nbsp; <a href="https://github.com/juanitogit/Modern-Moto/releases">Versiones</a>
@@ -9,13 +9,19 @@
 
 **Modern Moto** es un módulo de Vector que reorganiza el centro de control moderno de Motorola. Ajusta el brillo y el volumen con dos barras verticales, cambia el perfil de sonido y controla la reproducción desde la misma pantalla. Puedes seguir ordenando tus accesos con el editor de Motorola.
 
+## Novedad de la v0.9.1
+
+Con el centro de control abierto, las teclas de volumen ajustan la barra multimedia que ya tienes a la vista. Al cerrar el panel vuelve a aparecer el control flotante de Motorola.
+
+[![Comparación en el Edge 60 Fusion. Antes aparecía una segunda ventana sobre el reproductor. Ahora se actualiza la barra del panel.](docs/img/version.jpg)](https://github.com/juanitogit/Modern-Moto/releases/tag/v0.9.1)
+
 ## Así se ve
 
 | Centro de control | Editar accesos | Estado del módulo | Acerca del módulo |
 | :---: | :---: | :---: | :---: |
 | [![Panel con dos barras verticales, tarjetas y accesos circulares](docs/img/panel.png)](docs/img/panel.png) | [![Editor del sistema con iconos y etiquetas debajo](docs/img/editor.png)](docs/img/editor.png) | [![Inicio con el estado Módulo activo y el botón Reiniciar SystemUI](docs/img/inicio.png)](docs/img/inicio.png) | [![Versión, autor y dispositivos probados](docs/img/acerca.png)](docs/img/acerca.png) |
 
-Capturas de la v0.9.0 en un Edge 60 Fusion. Toca una imagen para ampliarla. Se ocultaron el nombre de la red y el operador.
+Capturas de la interfaz de la v0.9.0 en un Edge 60 Fusion. La v0.9.1 conserva este diseño. Toca una imagen para ampliarla. Se ocultaron el nombre de la red y el operador.
 
 ## Funciones
 
@@ -37,6 +43,8 @@ Capturas de la v0.9.0 en un Edge 60 Fusion. Toca una imagen para ampliarla. Se o
 El APK requiere **Android 14 o posterior** y un entorno con **Vector activo**. Puedes probarlo en otros modelos. La compatibilidad depende de los componentes de SystemUI que incluya cada firmware. Una actualización de Android puede cambiarlos.
 
 ## Instalación
+
+Si ya usas la v0.9.0, instala el APK sobre la versión anterior, reinicia SystemUI desde Modern Moto y pulsa **Comprobar**.
 
 1. [Descarga el APK firmado](https://github.com/juanitogit/Modern-Moto/releases/latest) e instálalo. En los ajustes de Motorola, busca **Centro de control** y elige el estilo **Moderno**.
 2. Abre **Vector → Módulos → Modern Moto** y activa el interruptor.
@@ -60,20 +68,20 @@ El APK requiere **Android 14 o posterior** y un entorno con **Vector activo**. P
 **Para volver al panel original**, desactiva Modern Moto en Vector y reinicia SystemUI. El módulo respeta tus ajustes de iconos de la barra de estado, tamaño de letra y accesibilidad.
 
 <details>
-<summary><strong>Verificar el APK de la v0.9.0</strong></summary>
+<summary><strong>Verificar el APK de la v0.9.1</strong></summary>
 
-El archivo de [Releases](https://github.com/juanitogit/Modern-Moto/releases/tag/v0.9.0) y la [copia del repositorio](build/Modern-Moto-0.9.0.apk) son idénticos. El identificador de la aplicación es `io.local.panel27` y el código de versión es `14`.
+El archivo de [Releases](https://github.com/juanitogit/Modern-Moto/releases/tag/v0.9.1) y la [copia del repositorio](build/Modern-Moto-0.9.1.apk) son idénticos. El identificador de la aplicación es `io.local.panel27` y el código de versión es `16`. Android muestra `0.9.1-local.2` porque distribuimos la misma compilación que se probó en el teléfono.
 
 En PowerShell, abre la carpeta donde descargaste el APK y ejecuta
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Modern-Moto-0.9.0.apk
+Get-FileHash -Algorithm SHA256 .\Modern-Moto-0.9.1.apk
 ```
 
-Compara el resultado con el [SHA-256 publicado](build/Modern-Moto-0.9.0.apk.sha256).
+Compara el resultado con el [SHA-256 publicado](build/Modern-Moto-0.9.1.apk.sha256).
 
 ```text
-2bb9a48890239979feb8b29d0703d1ae9cc44f6b4f52141ebf834358119b1d03
+9cf9ea8ca1dd30780a8f109b963c52d08c3688e1fafa4781ed02a34f008c06f3
 ```
 
 </details>
