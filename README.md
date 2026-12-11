@@ -1,7 +1,8 @@
 ![Modern Moto para Vector. Centro de control y editor en un Motorola Edge 60 Fusion](docs/img/portada.jpg)
 
 <p align="center">
-  <strong><a href="https://github.com/juanitogit/Modern-Moto/releases/download/v0.9.1/Modern-Moto-0.9.1.apk">Descargar APK · v0.9.1</a></strong>
+  <strong><a href="https://github.com/juanitogit/Modern-Moto/releases/download/v0.9.2/Modern-Moto-0.9.2.apk">Descargar APK · v0.9.2</a></strong>
+  &nbsp; · &nbsp; <a href="README.en.md">English</a>
   &nbsp; · &nbsp; <a href="#instalación">Instalación</a>
   &nbsp; · &nbsp; <a href="#compatibilidad">Compatibilidad</a>
   &nbsp; · &nbsp; <a href="https://github.com/juanitogit/Modern-Moto/releases">Versiones</a>
@@ -9,23 +10,25 @@
 
 **Modern Moto** es un módulo de Vector que reorganiza el centro de control moderno de Motorola. Ajusta el brillo y el volumen con dos barras verticales, cambia el perfil de sonido y controla la reproducción desde la misma pantalla. Puedes seguir ordenando tus accesos con el editor de Motorola.
 
-## Novedad de la v0.9.1
+## Novedades de la v0.9.2
 
-Con el centro de control abierto, las teclas de volumen ajustan la barra multimedia que ya tienes a la vista. Al cerrar el panel vuelve a aparecer el control flotante de Motorola.
+**El centro de control y el editor respetan el idioma del teléfono.** Corregimos un error que cambiaba algunos nombres de los accesos a español en dispositivos configurados en otros idiomas.
 
-[![Comparación en el Edge 60 Fusion. Antes aparecía una segunda ventana sobre el reproductor. Ahora se actualiza la barra del panel.](docs/img/version.jpg)](https://github.com/juanitogit/Modern-Moto/releases/tag/v0.9.1)
+Para cambiar el idioma de la app, toca el **globo de la esquina superior izquierda** de Modern Moto. Elige **Usar idioma del sistema**, **Español** o **English**. Android guarda la elección y la aplica a la guía, los diagnósticos, la vista previa, los avisos de reinicio y «Acerca del módulo».
+
+[![Selector de idioma de Modern Moto en español e inglés](docs/img/idiomas.jpg)](https://github.com/juanitogit/Modern-Moto/releases/tag/v0.9.2)
 
 ## Así se ve
 
-| Centro de control | Editar accesos | Estado del módulo | Acerca del módulo |
-| :---: | :---: | :---: | :---: |
-| [![Panel con dos barras verticales, tarjetas y accesos circulares](docs/img/panel.png)](docs/img/panel.png) | [![Editor del sistema con iconos y etiquetas debajo](docs/img/editor.png)](docs/img/editor.png) | [![Inicio con el estado Módulo activo y el botón Reiniciar SystemUI](docs/img/inicio.png)](docs/img/inicio.png) | [![Versión, autor y dispositivos probados](docs/img/acerca.png)](docs/img/acerca.png) |
+| Centro de control | Editar accesos | Acerca del módulo |
+| :---: | :---: | :---: |
+| [![Panel con dos barras verticales, tarjetas y accesos circulares](docs/img/panel.png)](docs/img/panel.png) | [![Editor del sistema con iconos y etiquetas debajo](docs/img/editor.png)](docs/img/editor.png) | [![Modern Moto 0.9.2, autor y dispositivos probados](docs/img/acerca.png)](docs/img/acerca.png) |
 
-Capturas de la interfaz de la v0.9.0 en un Edge 60 Fusion. La v0.9.1 conserva este diseño. Toca una imagen para ampliarla. Se ocultaron el nombre de la red y el operador.
+El panel y el editor se capturaron en un Edge 60 Fusion con la v0.9.0. Su diseño se mantiene. Las capturas de la app corresponden a la v0.9.2. Toca una imagen para ampliarla.
 
 ## Funciones
 
-- **Brillo y volumen.** El sol cambia de tamaño con el brillo y muestra una «A» en modo automático. El icono de volumen refleja la salida de audio que detecta Android.
+- **Brillo y volumen.** El sol cambia de tamaño con el brillo y muestra una «A» en modo automático. El icono de volumen refleja la salida de audio que detecta Android. Con el panel abierto, las teclas ajustan la barra multimedia sin mostrar otra ventana.
 - **Sonido, vibración y silencio.** El selector controla el timbre. «No molestar» se gestiona por separado.
 - **Conexiones y música.** Wi‑Fi, zona Wi‑Fi y datos móviles quedan junto al reproductor. Los controles disponibles dependen de la app de música.
 - **Panel y notificaciones.** Al deslizar, la animación sigue el dedo. Las dos cortinas comparten el desenfoque de fondo con el teléfono desbloqueado.
@@ -44,7 +47,7 @@ El APK requiere **Android 14 o posterior** y un entorno con **Vector activo**. P
 
 ## Instalación
 
-Si ya usas la v0.9.0, instala el APK sobre la versión anterior, reinicia SystemUI desde Modern Moto y pulsa **Comprobar**.
+Si ya usas la v0.9.0 o la v0.9.1, instala el APK sobre la versión anterior, reinicia SystemUI desde Modern Moto y pulsa **Comprobar**.
 
 1. [Descarga el APK firmado](https://github.com/juanitogit/Modern-Moto/releases/latest) e instálalo. En los ajustes de Motorola, busca **Centro de control** y elige el estilo **Moderno**.
 2. Abre **Vector → Módulos → Modern Moto** y activa el interruptor.
@@ -63,25 +66,26 @@ Si ya usas la v0.9.0, instala el APK sobre la versión anterior, reinicia System
 | Panel pendiente | Comprueba el estilo moderno, abre el panel una vez y pulsa **Comprobar**. |
 | Faltan accesos | En el lápiz de edición, añade los accesos que indique la app. Revisa Wi‑Fi, Zona Wi‑Fi y Datos móviles. |
 | Actualización pendiente | Reinicia SystemUI para cargar la nueva versión. |
+| Los accesos siguen en español | Comprueba que instalaste la v0.9.2, reinicia SystemUI y revisa el idioma del teléfono. El globo cambia solo el idioma de la app. |
 | Activación parcial o SystemUI no compatible | Desactiva el módulo si la interfaz falla y [envía un informe](https://github.com/juanitogit/Modern-Moto/issues/new?template=compatibilidad.yml). |
 
 **Para volver al panel original**, desactiva Modern Moto en Vector y reinicia SystemUI. El módulo respeta tus ajustes de iconos de la barra de estado, tamaño de letra y accesibilidad.
 
 <details>
-<summary><strong>Verificar el APK de la v0.9.1</strong></summary>
+<summary><strong>Verificar el APK de la v0.9.2</strong></summary>
 
-El archivo de [Releases](https://github.com/juanitogit/Modern-Moto/releases/tag/v0.9.1) y la [copia del repositorio](build/Modern-Moto-0.9.1.apk) son idénticos. El identificador de la aplicación es `io.local.panel27` y el código de versión es `16`. Android muestra `0.9.1-local.2` porque distribuimos la misma compilación que se probó en el teléfono.
+El archivo de [Releases](https://github.com/juanitogit/Modern-Moto/releases/tag/v0.9.2) y la [copia del repositorio](build/Modern-Moto-0.9.2.apk) son idénticos. El identificador de la aplicación es `io.local.panel27` y el código de versión es `17`.
 
-En PowerShell, abre la carpeta donde descargaste el APK y ejecuta
+Abre PowerShell en la carpeta de descarga y calcula la suma SHA-256 del APK.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\Modern-Moto-0.9.1.apk
+Get-FileHash -Algorithm SHA256 .\Modern-Moto-0.9.2.apk
 ```
 
-Compara el resultado con el [SHA-256 publicado](build/Modern-Moto-0.9.1.apk.sha256).
+Compara el resultado con el [SHA-256 publicado](build/Modern-Moto-0.9.2.apk.sha256).
 
 ```text
-9cf9ea8ca1dd30780a8f109b963c52d08c3688e1fafa4781ed02a34f008c06f3
+65dc5d2a4a21bbff2f750617b0448874efa458502eb980da9a18823a2ba3fb6d
 ```
 
 </details>
