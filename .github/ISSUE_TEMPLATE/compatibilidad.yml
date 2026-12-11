@@ -1,0 +1,41 @@
+name: Compatibilidad y fallos
+description: Informa de un problema con el centro de control o la activación en Vector.
+title: "[Modelo] Breve descripción del problema"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Este informe será público. Oculta las notificaciones, los nombres de red y cualquier otro dato personal. No incluyas el IMEI ni el número de serie.
+  - type: input
+    id: modelo
+    attributes:
+      label: Modelo de Motorola
+      placeholder: Edge 60 Fusion
+    validations:
+      required: true
+  - type: input
+    id: sistema
+    attributes:
+      label: Versión de Android y número de compilación
+      placeholder: Android 17 · A171SVCH.41-15-2
+    validations:
+      required: true
+  - type: input
+    id: versiones
+    attributes:
+      label: Versiones de Modern Moto y Vector
+      placeholder: Modern Moto 0.9.0 · Vector 2.2
+    validations:
+      required: true
+  - type: input
+    id: estado
+    attributes:
+      label: Mensaje al pulsar Comprobar en Modern Moto
+      placeholder: Módulo activo
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué ocurre y cómo se puede reproducir?
+      description: Indica los pasos, qué esperabas y qué ocurrió. Menciona otros módulos que modifiquen SystemUI si los usas.
+    validations:
+      required: true
